@@ -1,0 +1,10 @@
+{
+  "name": "Bombur_The_Tipsy",
+  "version_number": "0.1.0",
+  "website_url": "https://github.com/binbinmods/Bombur",
+  "description": "New Hero Mod for Bombur, the Tipsy. ...",
+  "dependencies": [
+    "meds-Obeliskial_Content-1.5.6",
+    "meds-Obeliskial_Essentials-1.5.0"
+  ]
+}
